@@ -1,0 +1,16 @@
+---
+description: After website edits, commit and push so GitHub Pages updates
+alwaysApply: true
+---
+
+# Publish site updates
+
+This site is published on GitHub Pages from the `main` branch.
+
+When the user asks to change the website, after the change is done:
+
+1. Commit the site files on `main` with a short message about why the change was made.
+2. Push to `origin` so GitHub Pages updates.
+3. Do not commit secrets. Do not force-push.
+
+Do this only for changes the user asked for. Do not commit unrelated files.
