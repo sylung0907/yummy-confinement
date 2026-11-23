@@ -465,11 +465,6 @@ main > section:nth-child(odd) .facts li { border-top-color: rgba(251, 246, 239, 
   color: rgba(255, 250, 246, 0.82);
 }
 
-.form-note .story-en {
-  display: block;
-  margin-top: 0.25rem;
-}
-
 .order-form input,
 .order-form select,
 .order-form textarea {
@@ -502,13 +497,6 @@ main > section:nth-child(odd) .facts li { border-top-color: rgba(251, 246, 239, 
 .choice input { width: auto; margin: 0; }
 
 .order-form .button { width: 100%; }
-
-.form-note {
-  margin: 0;
-  color: rgba(60, 45, 35, 0.55);
-  font-size: 0.92rem;
-  line-height: 1.7;
-}
 
 .site-footer {
   padding: 2.5rem 6vw 3rem;
